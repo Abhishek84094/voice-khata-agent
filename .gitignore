@@ -1,0 +1,11 @@
+node_modules
+.env
+dist/
+dev-dist/
+scratch/
+
+.env.local
+.env.*.local
+node-v22.13.0-win-x64/
+*.zip
+node_install/test_gemini.js
