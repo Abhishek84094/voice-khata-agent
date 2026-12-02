@@ -39,54 +39,7 @@
 
 </div>
 
----
 
-## 🌐 Live Application
-🔗 **Production URL:** [https://voicekhaata-frontend.onrender.com/](https://voicekhaata-frontend.onrender.com/)  
-🔗 **Backend API:** [https://voicekhata-tif3.onrender.com/](https://voicekhata-tif3.onrender.com/)
-
-## 👥 Team Details
-
-**Team Name:** Fin Fusion  
-**Project Name:** VoiceKhata  
-**Track Name:** Fintech + AI + NLP  
-
-<br/>
-
-<table>
-<tr>
-<th align="left">Name</th>
-<th align="center">Role</th>
-<th align="left">Email</th>
-<th align="left">Contributions</th>
-</tr>
-<tr>
-<td><strong>Harshika Dixit</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/📋-Research-E11D48?style=flat-square" /> <img src="https://img.shields.io/badge/⭐_Team_Leader-FFD700?style=flat-square" /></td>
-<td><a href="mailto:harshikadixit9@gmail.com">harshikadixit9@gmail.com</a></td>
-<td>Govt. Guidelines Research · Architecture · Presentation · Testing</td>
-</tr>
-<tr>
-<td><strong>Vansh Gupta</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/⚙️-Backend-339933?style=flat-square" /></td>
-<td><a href="mailto:vanshgupta26112005@gmail.com">vanshgupta26112005@gmail.com</a></td>
-<td>Backend Development</td>
-</tr>
-<tr>
-<td><strong>Vineet Singh Chandel</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/🔮-Full_Stack-F97316?style=flat-square" /></td>
-<td><a href="mailto:vineetsinghk06@gmail.com">vineetsinghk06@gmail.com</a></td>
-<td>Frontend + Backend Development</td>
-</tr>
-<tr>
-<td><strong>Avika Srivastava</strong></td>
-<td align="center"><img src="https://img.shields.io/badge/✨-Design_%26_AI-8B5CF6?style=flat-square" /></td>
-<td><a href="mailto:Avika.srivastava.280@gmail.com">Avika.srivastava.280@gmail.com</a></td>
-<td>UI/UX Design · AI Training · Testing</td>
-</tr>
-</table>
-
----
 
 ## 📖 About
 
