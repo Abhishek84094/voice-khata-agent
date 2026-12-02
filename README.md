@@ -154,19 +154,6 @@ VoiceKhata is a simple voice-based **Khata management demo** for recording custo
 
 📄 **[View VoiceKhata Presentation (PDF)](docs/VoiceKhata-presentation.pdf)**
 
----
-
-## ⚠️ Important
-
-> **Note:** VoiceKhata is currently a **demo/MVP**. The project is intended to demonstrate voice-based Khata management and is not a production accounting system.
-
----
-
-## 🌐 Live Demo
-
-🔗 **[Launch VoiceKhata Live Demo](https://voicekhaata-frontend.onrender.com/)**
-
----
 
 ## 📁 Project Structure
 
