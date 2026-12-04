@@ -150,9 +150,6 @@ VoiceKhata is a simple voice-based **Khata management demo** for recording custo
 
 ---
 
-## 📊 Project Presentation
-
-📄 **[View VoiceKhata Presentation (PDF)](docs/VoiceKhata-presentation.pdf)**
 
 
 ## 📁 Project Structure
